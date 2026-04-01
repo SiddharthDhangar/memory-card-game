@@ -1,16 +1,64 @@
-# React + Vite
+# 🧠 Memory Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive **Memory Card Game** built using React.
 
-Currently, two official plugins are available:
+## 🚀 About the Game
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* 4 × 4 grid (16 cards)
+* Each number appears **twice**
+* Match both cards to remove them from the board
+* If cards don't match, they flip back
+* Game is time-based ⏱️
 
-## React Compiler
+## 🎮 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Hidden cards using `?`
+* Flip animation logic
+* Matching pair detection
+* Cards disappear on correct match
+* Timer countdown
+* "Time's Up" UI when user loses
+* Restart / Play Again option
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React (Vite)
+* JavaScript
+* CSS
+
+## 📂 Project Structure
+
+```
+Memory Game/
+│── node_modules/
+│── public/
+│── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│── index.html
+│── package.json
+│── vite.config.js
+```
+
+## ▶️ Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## 💡 How to Play
+
+1. Click on cards to reveal numbers
+2. Match two identical numbers
+3. Matched cards disappear
+4. Finish before time runs out!
+
+## 📌 Note
+
+This project focuses on logic building, state management, and user interaction.
+
+---
+
+🔥 Simple project but fun + good for logic building!
